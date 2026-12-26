@@ -1,0 +1,14 @@
+Sarah Miller
+Austin, TX | sarah.miller@example.com
+
+Junior Python developer who builds small web and AI apps.
+
+Skills: Python, SQL, Git, pandas, Streamlit, LangChain, pytest
+
+Projects
+- Expense Tracker: a terminal app that saves expenses to JSON and reports monthly totals.
+- Habit Tracker: the same core as a terminal, desktop and Streamlit web app.
+- Meeting Notes Summarizer: turns meeting transcripts into action items with a local AI model.
+
+Education
+- Lakeside Community College, Austin: Associate degree in Computer Programming, 2026

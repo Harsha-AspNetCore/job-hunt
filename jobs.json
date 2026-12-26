@@ -1,0 +1,110 @@
+[
+  {
+    "id": 101,
+    "title": "Junior Python Developer",
+    "company": "Lone Star Health Tech",
+    "city": "Austin",
+    "state": "TX",
+    "remote": false,
+    "salary": 88000,
+    "skills": ["Python", "SQL", "Git", "Django"],
+    "deadline": "2027-02-12",
+    "description": "Build and test the Django back end of a patient scheduling app with a team of six."
+  },
+  {
+    "id": 102,
+    "title": "Backend Engineer, Python",
+    "company": "Summit Cloud Works",
+    "city": "Denver",
+    "state": "CO",
+    "remote": true,
+    "salary": 118000,
+    "skills": ["Python", "FastAPI", "PostgreSQL", "Docker", "AWS"],
+    "deadline": "2027-03-05",
+    "description": "Design FastAPI services for a cloud billing platform. Three or more years of backend experience."
+  },
+  {
+    "id": 103,
+    "title": "Data Analyst",
+    "company": "Prairie Foods",
+    "city": "Chicago",
+    "state": "IL",
+    "remote": false,
+    "salary": 72000,
+    "skills": ["SQL", "Excel", "pandas", "Tableau"],
+    "deadline": "2027-01-29",
+    "description": "Turn sales data from 40 grocery stores into weekly reports and dashboards."
+  },
+  {
+    "id": 104,
+    "title": "Python Developer",
+    "company": "Cascade Analytics",
+    "city": "Seattle",
+    "state": "WA",
+    "remote": true,
+    "salary": 105000,
+    "skills": ["Python", "pandas", "SQL", "Git", "Docker"],
+    "deadline": "2027-02-26",
+    "description": "Write Python data pipelines and small internal tools for an analytics team."
+  },
+  {
+    "id": 105,
+    "title": "QA Automation Engineer",
+    "company": "Desert Sun Retail",
+    "city": "Phoenix",
+    "state": "AZ",
+    "remote": false,
+    "salary": 80000,
+    "skills": ["Python", "Playwright", "pytest", "Git"],
+    "deadline": "2027-02-05",
+    "description": "Automate browser tests for an online store with Playwright and pytest."
+  },
+  {
+    "id": 106,
+    "title": "Frontend Developer",
+    "company": "Harbor Lights Media",
+    "city": "Boston",
+    "state": "MA",
+    "remote": true,
+    "salary": 98000,
+    "skills": ["JavaScript", "React", "CSS", "Git"],
+    "deadline": "2027-02-19",
+    "description": "Build React pages for a news website with millions of monthly readers."
+  },
+  {
+    "id": 107,
+    "title": "AI Application Developer",
+    "company": "Bluebird Labs",
+    "city": "Austin",
+    "state": "TX",
+    "remote": false,
+    "salary": 112000,
+    "skills": ["Python", "LangChain", "Streamlit", "SQL", "Git"],
+    "deadline": "2027-03-12",
+    "description": "Build AI assistants with LangChain and Streamlit for customer support teams."
+  },
+  {
+    "id": 108,
+    "title": "IT Support Specialist",
+    "company": "Gateway Logistics",
+    "city": "Dallas",
+    "state": "TX",
+    "remote": false,
+    "salary": 58000,
+    "skills": ["Windows", "Networking", "Customer service"],
+    "deadline": "2027-01-22",
+    "description": "Help 300 warehouse staff with laptops, printers and network problems."
+  },
+  {
+    "id": 109,
+    "title": "Data Engineer",
+    "company": "Rose City Energy",
+    "city": "Portland",
+    "state": "OR",
+    "remote": false,
+    "salary": 110000,
+    "skills": ["Python", "SQL", "Airflow", "AWS"],
+    "deadline": "2027-03-19",
+    "description": "Move meter readings from 200,000 homes into a data warehouse every night."
+  }
+]
